@@ -1,3 +1,5 @@
+> Built by [Saravana Shrutheesh M](https://saravanashrutheesh.me/) · [Portfolio](https://saravanashrutheesh.me/)
+
 # Boardroom-AI Analytics Platform
 
 Boardroom-AI is an enterprise-grade local analytics platform designed for managers overseeing 250+ employees. It allows users to upload any business data file (Excel, CSV, JSON, TSV, TXT), automatically cleans and profiles it, detects relevant key performance indicators (KPIs), performs statistical analysis, builds interactive visualization dashboards, and provides an interactive natural language chat interface to query the data.
